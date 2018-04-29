@@ -12,10 +12,21 @@ However there is an "early-access" 1.5 release, which has more features and supp
 
 I recommend using the XDXF files with GoldenDict 1.5 for the best experience.
 
-### XDXF files with GoldenDict 1.5 (Recommended) ###
+*XDXF (Recommended):* Use the files ending with `.dict.xdxf` during Step 2 below.
 
-Go to the GoldenDict 1.5 download link above and download the latest installer.
+*StarDict:* Use the files ending with `.StarDict.ifo`, `.StarDict.dict`, `.StarDict.idx`, and `.StarDict.syn` during Step 2 below.
 
-### StarDict files with GoldenDict 1.0.1/1.5 ###
+### GoldenDict Setup ###
 
-Go to either of the GoldenDict download links above and download the latest installer.
+1. Create a folder to store your dictionaries.
+2. Copy the dictionary files you want into the folder from Step 1.
+3. Go to the GoldenDict 1.5 download link above.
+4. Download and run the latest installer.
+5. Start GoldenDict.
+6. Go to `Edit` -> `Dictionaries`.
+7. You should be on the `Sources` -> `Files` tab.
+8. Click on the `Add...` button and select the folder in Step 1.
+9. If you've organized your dictionaries into sub-folders, check the `Recursive` check-box next to the folder entry you just added.
+10. Click `Ok`.
+
+GoldenDict will take a minute to scan and index the dictionaries in the folder. From now on, GoldenDict will automatically detect any changes you make to the folder: adding, removing, updating dictionaries.
