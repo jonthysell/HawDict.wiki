@@ -1,4 +1,4 @@
-HawDict creates offline versions of popular Hawaiian dictionaries in a variety of digital dictionary formats.
+HawDict creates offline versions of popular Hawaiian dictionaries in a variety of digital formats.
 
 ## Creating the Dictionaries ##
 
