@@ -25,11 +25,11 @@ ColorDict Dictionary should take a moment to re-scan and re-index the dictionari
 
 ## GoldenDict ##
 
-GoldenDict is a powerful dictionary app that works on a variety of platforms (including Android). While the desktop versions are free, the full mobile versions are not.
+GoldenDict is a powerful dictionary app that works on a variety of platforms (including Android). While the desktop versions are free, the full mobile version is not.
 
 [GoldenDict on Google Play](https://play.google.com/store/apps/details?id=mobi.goldendict.android) *Paid, ~$4.99*
 
-However, if you're comfortable with side-loading an APK, you can download GoldenDict Free directly from their website. It's the same as the paid version, only it limits you to 5 dictionaries. Note that for HawDict, each translation direction (Hawaiian to English and English Hawaiian) each count as separate dictionaries.
+However, if you're comfortable with side-loading an APK, you can download *GoldenDict Free* directly from their website. It's the same as the paid version, only it limits you to 5 dictionaries. Keep in mind that for HawDict, each translation direction (Hawaiian to English and English Hawaiian) each count as separate dictionaries.
 
 [GoldenDict Free APKs](http://goldendict.mobi/downloads/android/free/) *Free, 5 Dictionary Limit*
 
