@@ -1,13 +1,13 @@
 [Home](Home)
 
-**Create**
+**Create Dictionaries**
 
-[Build](BuildHawDict)
+[Build HawDict](BuildHawDict)
 
-[Run](RunHawDict)
+[Run HawDict](RunHawDict)
 
 
-**Install**
+**Install Dictionaries**
 
 [Windows](WindowsInstall)
 
