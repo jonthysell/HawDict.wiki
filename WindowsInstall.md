@@ -6,11 +6,11 @@ GoldenDict is a powerful free dictionary app that works on a variety of platform
 
 [GoldenDict 1.0.1 Downloads](http://goldendict.org/download.php)
 
-However there is an "early-access" 1.5 release, which has more features and supports many more dictionary files.
+However there is an "early-access" 1.5 release, which has more features and supports many more dictionary formats.
 
 [GoldenDict 1.5 Downloads](https://github.com/goldendict/goldendict/wiki/Early-Access-Builds-for-Windows)
 
-I recommend using the XDXF files with GoldenDict 1.5 for the best experience.
+I recommend using the XDXF format with GoldenDict 1.5 for the best experience.
 
 *XDXF (Recommended):* Use the files ending with `.dict.xdxf` during Step 2 below.
 
