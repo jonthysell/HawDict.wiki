@@ -17,4 +17,4 @@ Linux
 
 [Android](AndroidInstall)
 
-iPhone
+[iOS](IOSInstall)
