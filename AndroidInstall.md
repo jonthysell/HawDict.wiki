@@ -1,6 +1,6 @@
 There are a variety of dictionary apps that run on Android and are compatible with files produced by HawDict.
 
-**Note:** You'll need some way of managing the file system on your phone so that you can copy the dictionary files into the correct folder(s).
+**Note:** You'll need some way of managing the file system on your device so that you can copy the dictionary files into the correct folder(s).
 
 ## ColorDict Dictionary ##
 
@@ -8,13 +8,13 @@ ColorDict Dictionary is a popular and free (ad-supported) dictionary app on Andr
 
 [ColorDict Dictionary on Google Play](https://play.google.com/store/apps/details?id=com.socialnmobile.colordict) *Free, Ad-Supported*
 
-Unfortunately, as of this moment none of the HawDict dictionaries are published on Google Play, so you'll need to copy the files manually to your phone. Use the StarDict-formatted files, ie. all of the files ending with `.StarDict.ifo`, `.StarDict.dict`, `.StarDict.idx`, and `.StarDict.syn`.
+Unfortunately, as of this moment none of the HawDict dictionaries are published on Google Play, so you'll need to copy the files manually to your device. Use the StarDict-formatted files, ie. all of the files ending with `.StarDict.ifo`, `.StarDict.dict`, `.StarDict.idx`, and `.StarDict.syn`.
 
 ### ColorDict Dictionary Setup ###
 
 1. Install ColorDict Dictionary onto your Android device.
 2. Run the ColorDict Dictionary app at least once.
-3. Browse the file system on your phone and look for the `/dictdata/` folder.
+3. Browse the file system on your device and look for the `/dictdata/` folder.
 4. Copy the StarDict-formatted files into the `/dictdata/` folder.
 5. Start ColorDict Dictionary.
 6. If the app doesn't prompt you to (or automatically) index the new dictionaries:
@@ -41,11 +41,11 @@ Whichever you choose, the mobile versions of GoldenDict do not support all of th
 
 1. Install GoldenDict onto your Android device.
 2. Run the GoldenDict app at least once.
-3. Browse the file system on your phone and look for the `/GoldenDict/` folder.
+3. Browse the file system on your device and look for the `/GoldenDict/` folder.
 4. Copy the StarDict-formatted files into the `/GoldenDict/` folder.
 5. Start GoldenDict.
 6. If the app doesn't prompt you to (or automatically) index the new dictionaries:
-    1. Tap the back arrow on you phone (if necessary) to bring up the menu at the bottom of the screen.
+    1. Tap the back arrow on you device (if necessary) to bring up the menu at the bottom of the screen.
     2. Tap on the three vertical dots in the bottom right-corner of the app and select `Re-scan dictionaries`.
     3. Tap `Proceed` if prompted.
 
