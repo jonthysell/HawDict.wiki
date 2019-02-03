@@ -14,4 +14,4 @@ HawDict creates offline versions of popular Hawaiian dictionaries in a variety o
 
 ### Mobile ###
 * [Installing the dictionaries on Android](AndroidInstall)
-* Installing the dictionaries on iPhone *Coming Soon*
+* [Installing the dictionaries on iOS](IOSInstall)
