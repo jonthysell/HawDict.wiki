@@ -1,13 +1,12 @@
 [Home](Home)
 
+[FAQ](FAQ)
+
 **Create Dictionaries**
 
 [Build HawDict](BuildHawDict)
 
 [Run HawDict](RunHawDict)
-
-[FAQ](FAQ)
-
 
 **Install Dictionaries**
 
