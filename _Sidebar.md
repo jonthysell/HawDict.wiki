@@ -6,6 +6,8 @@
 
 [Run HawDict](RunHawDict)
 
+[FAQ](FAQ)
+
 
 **Install Dictionaries**
 
