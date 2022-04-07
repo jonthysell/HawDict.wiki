@@ -14,6 +14,6 @@ It only takes a couple minutes to build the dictionaries, though it will take lo
 The end result will be several sub-folders (one per source dictionary) with the created dictionary files. The files will be named according to the direction of the translation (Hawaiian to English or English to Hawaiian) and can be of the following types:
 
  * `*.clean.txt`: simple tab-delimited text file of terms and definitions
- * `*.dict.xdxf`: XDXF structured XML file
- * `*.StarDict.*`: StarDict-formatted binary files
- * `*.html.tmp`: temporary file with the raw source data (helps reduce bandwidth usage)
+ * `*.dict.xdxf`: [XDXF](https://en.wikipedia.org/wiki/XDXF) structured XML file
+ * `*.StarDict.*`: [StarDict](https://en.wikipedia.org/wiki/StarDict) formatted binary files
+ * `*.html.tmp`: temporary file with the raw HTML source data (helps reduce bandwidth usage)
