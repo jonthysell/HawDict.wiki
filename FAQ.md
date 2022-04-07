@@ -4,7 +4,7 @@
 
 ## I've found a problem with an entry in one of the dictionaries, what can I do? ##
 
-Open an issue here on the site with the book and the problem entry. Unfortunately the source text provided by [Ulukau](https://ulukau.org/) has many scanning and formatting errors. While HawDict does fix many of the mistakes, each dictionary contains thousands of entries and I simply can't verify them each entry myself.
+Open an issue here on the site with the book and the problem entry. Unfortunately the source text provided by [Ulukau](https://ulukau.org/) has many scanning and formatting errors. While HawDict does fix many of the mistakes, each dictionary contains thousands of entries and I simply can't verify them all myself.
 
 ## Why do I need to run HawDict myself? Why can't you just provide the final dictionary files? ##
 
