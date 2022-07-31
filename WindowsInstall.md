@@ -2,15 +2,15 @@ There are a variety of dictionary applications that run on Windows and are compa
 
 ## GoldenDict ##
 
-GoldenDict is a powerful free dictionary app that works on a variety of platforms (including Windows). Version 1.0.1 is the latest "stable" release, but it was released way back in 2010 where it looks like development stalled for a while.
+GoldenDict is a powerful free dictionary app that works on a variety of platforms (including Windows).
 
-[GoldenDict 1.0.1 Downloads](http://goldendict.org/download.php)
+If you're on Windows 10+, the easiest way to get GoldenDict is here: [GoldenDict on the Microsoft Store](https://apps.microsoft.com/store/detail/golden-dict/9NRZG2JHZ9NT)
 
-However there is an "early-access" 1.5 release, which has more features and supports many more dictionary formats.
+Otherwise, that same version is available via ZIP or standard installer here: [GoldenDict 1.5 Downloads](https://github.com/goldendict/goldendict/wiki/Early-Access-Builds-for-Windows)
 
-[GoldenDict 1.5 Downloads](https://github.com/goldendict/goldendict/wiki/Early-Access-Builds-for-Windows)
+> Note: Technically, version 1.0.1 is the latest "stable" release, but it was released way back in 2010 where it looks like development stalled for a while. If you still want it, it's here: [GoldenDict 1.0.1 Downloads](http://goldendict.org/download.php)
 
-I recommend using the XDXF format with GoldenDict 1.5 for the best experience.
+I recommend using the XDXF format with GoldenDict 1.5 for the best experience, but if you're using 1.0.1 you'll want to use the StarDict format files.
 
 *XDXF (Recommended):* Use the files ending with `.dict.xdxf` during Step 2 below.
 
