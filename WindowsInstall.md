@@ -10,11 +10,11 @@ Otherwise, that same version is available via ZIP or standard installer here: [G
 
 > Note: Technically, version 1.0.1 is the latest "stable" release, but it was released way back in 2010 where it looks like development stalled for a while. If you still want it, it's here: [GoldenDict 1.0.1 Downloads](http://goldendict.org/download.php)
 
-I recommend using the XDXF format with GoldenDict 1.5 for the best experience, but if you're using 1.0.1 you'll want to use the StarDict format files.
+I recommend using the StarDict format files for the best experience, though you can also use the XDXF files.
 
-*XDXF (Recommended):* Use the files ending with `.dict.xdxf` during Step 2 below.
+*StarDict (Recommended):* Use the files ending with `.StarDict.ifo`, `.StarDict.dict`, `.StarDict.idx`, and `.StarDict.syn` during Step 2 below.
 
-*StarDict:* Use the files ending with `.StarDict.ifo`, `.StarDict.dict`, `.StarDict.idx`, and `.StarDict.syn` during Step 2 below.
+*XDXF:* Use the files ending with `.dict.xdxf` during Step 2 below.
 
 ### GoldenDict Setup ###
 
